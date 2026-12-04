@@ -1,0 +1,24 @@
+Name: Riya Verma
+Age: 17
+Mobile: 9876543211
+ID Type: PAN
+ID Number: ABCDE1234F
+Status: REJECTED
+Reason: Age must be 18 or above.
+--------------------------
+Name: Meera Joshi
+Age: 25
+Mobile: 12345
+ID Type: Passport
+ID Number: AB123456
+Status: REJECTED
+Reason: Mobile number must have 10 digits.
+--------------------------
+Name: juhi
+Age: 20
+Mobile: 7339941733
+ID Type: Aadhaar
+ID Number: 466714-001354
+Status: REJECTED
+Reason: Aadhaar number must have 12 characters.
+--------------------------

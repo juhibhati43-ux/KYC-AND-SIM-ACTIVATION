@@ -1,0 +1,32 @@
+Activation No: 1
+Name: juhi
+Age: 19
+Mobile: 9844490789
+ID Type: Aadhaar
+ID Number: 366714001354
+Status: ACTIVATED
+--------------------------
+Activation No: 2
+Name: Aarav Sharma
+Age: 22
+Mobile: 9876543210
+ID Type: Aadhaar
+ID Number: 123456789012
+Status: ACTIVATED
+--------------------------
+Activation No: 1
+Name: arushi
+Age: 20
+Mobile: 9596859172
+ID Type: Aadhaar
+ID Number: 466714001354
+Status: ACTIVATED
+--------------------------
+Activation No: 1
+Name: hrsh
+Age: 20
+Mobile: 7339941733
+ID Type: Aadhaar
+ID Number: 466714001354
+Status: ACTIVATED
+--------------------------
